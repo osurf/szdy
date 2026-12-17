@@ -11,8 +11,7 @@
 
 ★★天灭中共，瘟疫预警。告訴您的親人和朋友，赶快退出中共的“党、团、队”组织，**三退保平安**，不跟邪党陪葬！★★
 
- </FONT></STRONG><A href="https://d1j7c6m023fl7x.cloudfront.net/dta2V" target=_blank><STRONG><FONT size=4>纪录片《四亿人的觉醒》—对三退精神觉醒运动的调查</FONT></STRONG></A><STRONG><FONT size=4> 
-
+ 
 ★★诚心敬念“**法轮大法好、真善忍好**”，逢凶化吉，遇难呈祥,避瘟疫！★★
 
 ----------------------------------------------------------------------
@@ -41,7 +40,7 @@
 
 【安卓版翻墙软件】 安卓手机或平板电脑使用
 
-**自由门安卓版** ★推荐★ 自由门VPN1.7 -20260116 [下载](https://gitlab.com/szzd2/www/-/raw/master/szzd/fgvpn.apk)
+**自由门安卓版** ★推荐★ 自由门VPN1.8 -20261103 [下载](https://gitlab.com/szzd2/www/-/raw/master/szzd/fgvpn.apk)
  
 **无界安卓版**  下载地址 [无界一点通5.0下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/um5.apk)
 
@@ -61,7 +60,7 @@
 
 [声明退出党团队请点击这里](https://dfxrfb9070id6.cloudfront.net/tui) |||  [网址2](https://dhltq9qxjnmw2.cloudfront.net/tui) 
 
- </FONT></STRONG><A href="https://d1j7c6m023fl7x.cloudfront.net/dta2V" target=_blank><STRONG><FONT size=4>纪录片《四亿人的觉醒》—对三退精神觉醒运动的调查</FONT></STRONG></A><STRONG><FONT size=4> 
+目前退党(团,队)总人数：4.69亿
  
 ---------------------------------------------------------
 **●电子书下载** 
