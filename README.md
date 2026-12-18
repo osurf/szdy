@@ -66,7 +66,7 @@
 **●电子书下载** 
  
   
-**最新PDF电子期刊《真相》**：[第96期](https://bitbucket.org/fast2027/xiazai/downloads/zx96.pdf)  [第97期](https://bitbucket.org/fast2027/xiazai/downloads/zx97.pdf) [特刊：疫情凶猛 自救秘诀](https://bitbucket.org/fast2027/xiazai/downloads/zjmj-read.pdf) ||[疫情特刊：瘟疫有眼](https://bitbucket.org/fastfile2010/aaa202102/downloads/wyyy.pdf) 
+**最新PDF电子期刊《真相》**：[第96期](https://bitbucket.org/fast2027/xiazai/downloads/zx96.pdf)  [第97期](https://bitbucket.org/fast2027/xiazai/downloads/zx97.pdf) [特刊：疫情凶猛 自救秘诀](https://bitbucket.org/fast2027/xiazai/downloads/zjmj-read.pdf) |
 
 **九评共产党** 【epub手机版】[点击下载](https://bitbucket.org/cynm2024/down/downloads/9P.epub) 
 
