@@ -18,9 +18,9 @@
 
 ![](https://raw.githubusercontent.com/osurf/up/master/Web-Banner.jpg)
 
-**《为什么会有人类》** 法轮功创始人揭示天机！ || [下载PDF文档](https://bitbucket.org/cynm2024/down/downloads/price_2024.pdf)) 
+**《为什么会有人类》** 法轮功创始人揭示天机！ || [下载PDF文档](https://bitbucket.org/cynm2024/down/downloads/20230120.pdf)) 
 
-《共<m>产 主义的 终 极 目的（中国篇）》  [下载【epub手机版】](https://bitbucket.org/cynm2024/down/downloads/price_2024.pdf)  
+《共<m>产 主义的 终 极 目的（中国篇）》  [下载【epub手机版】](https://bitbucket.org/cynm2024/down/downloads/JPN-zjmd.epub)  
  
  本着对神造生命的无比珍视，本着对人类的深切关怀，向世人系统分析和揭示“共产邪灵”通过破坏文化、败坏道德而毁灭人类的天大阴谋。
  
@@ -32,11 +32,11 @@
 【电脑版翻墙软件】  看 动 态 网，晓天下事！
 
 
-**自 由 门** 8.05版（2025年8月17日) [点击下载最新版](https://github.com/freegate-release/website/archive/fgmalatest.zip)) [8.0版](https://bitbucket.org/fastfile2010/aaa202102/downloads/fg800p.rar) 
+**自 由 门** 8.05版（2025年8月17日) [点击下载最新版](https://github.com/freegate-release/website/archive/fgmalatest.zip)) [8.05版](https://bitbucket.org/fast2027/xiazai/downloads/fg805p.rar) 
 
-**无界 浏览** 21.32 (2021年7月10日)[点击下载最新版](https://bitbucket.org/fastfile2010/aaa202102/downloads/u2132.rar)
+**无界 浏览** 21.32 (2021年7月10日)[点击下载最新版](https://bitbucket.org/fast2027/xiazai/downloads/u2211.zip)
 
-**爱博电视**  ★推荐★海外电视直播IPPOTV绿色版 Ver.12（0944c）[点击下载最新版](https://bitbucket.org/fastfile2010/aaa202102/downloads/iPPOTV.rar)
+**爱博电视**  ★推荐★海外电视直播IPPOTV绿色版 Ver.12（0944c）[点击下载最新版](https://bitbucket.org/fast2027/xiazai/downloads/iPPOTV.rar)
 
 【安卓版翻墙软件】 安卓手机或平板电脑使用
 
@@ -65,23 +65,20 @@
 ---------------------------------------------------------
 **●电子书下载** 
  
- **真相特刊**：PDF[江泽民的三大罪恶](https://bitbucket.org/fastfile2010/aaa202102/downloads/zxtk-jzm.pdf)
-
-**《中华文明史》** 章天亮编著  下载 [pdf版上部](https://bitbucket.org/fastfile2010/aaa202102/downloads/zhwms-a.pdf)  [pdf版下部](https://bitbucket.org/fastfile2010/aaa202102/downloads/zhwms-b.pdf)  [ epub版上部](https://bitbucket.org/fastfile2010/aaa202102/downloads/zhwms-a.epub)  [ epub版下部](https://bitbucket.org/fastfile2010/aaa202102/downloads/zhwms-b.epub)
   
-**最新PDF电子期刊《真相》**：[第96期](https://bitbucket.org/fastfile2010/aaa202102/downloads/zx96.pdf)  [第97期](https://bitbucket.org/fastfile2010/aaa202102/downloads/zx97.pdf) [特刊：疫情凶猛 自救秘诀](https://bitbucket.org/fastfile2010/aaa202102/downloads/zjmj-read.pdf) ||[疫情特刊：瘟疫有眼](https://bitbucket.org/fastfile2010/aaa202102/downloads/wyyy.pdf) 
+**最新PDF电子期刊《真相》**：[第96期](https://bitbucket.org/fast2027/xiazai/downloads/zx96.pdf)  [第97期](https://bitbucket.org/fast2027/xiazai/downloads/zx97.pdf) [特刊：疫情凶猛 自救秘诀](https://bitbucket.org/fast2027/xiazai/downloads/zjmj-read.pdf) ||[疫情特刊：瘟疫有眼](https://bitbucket.org/fastfile2010/aaa202102/downloads/wyyy.pdf) 
 
 **九评共产党** 【epub手机版】[点击下载](https://bitbucket.org/cynm2024/down/downloads/9P.epub) 
 
-**解体党文化** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jtdwh.zip)
+**解体党文化** [点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_jtdwh.zip)
 
-**真实的马克思** [点击下载pdf版](https://bitbucket.org/fastfile2010/aaa202102/downloads/zsmx.pdf)
+**真实的马克思** [点击下载pdf版](https://bitbucket.org/fast2027/xiazai/downloads/zsmx.pdf)
 
-**江泽民其人** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jqr.zip)
+**江泽民其人** [点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_jqr.zip)
 
-**风雨天地行** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_fytdx.zip)
+**风雨天地行** [点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_fytdx.zip)
 
-**绝处逢生** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jcfs.zip)
+**绝处逢生** [点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_jcfs.zip)
 
 **●经典视频下载**（高速）
 
@@ -113,7 +110,7 @@
 
 愿被病痛逼到绝路上的朋友，能够受益，给自己的人生重新敞开希望的大门。
 
-[TXT电子书点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jcfs.zip)
+[TXT电子书点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_jcfs.zip)
 
 -------------------------------------------------------------
 
