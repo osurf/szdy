@@ -3,23 +3,24 @@
 <a name="1" id="1" target="_blank"></a> <span id="1"></span>
 # 欢迎来到翻墙部落！
 
-打开天窗,听一听外面的声音... <A href="https://github.com/uuu3/u/blob/master/u.md#1" target=_blank><STRONG><FONT size=4>中国禁闻</FONT></STRONG></A><STRONG><FONT size=4> | </FONT></STRONG><A href="https://github.com/uuu3/u/blob/master/u.md#1" target=_blank><STRONG><FONT size=4>全球时事热点</FONT></STRONG></A><STRONG><FONT size=4> | [在线视频高速入口](https://d7gsazrogqicg.cloudfront.net/98gj)
+打开天窗,听一听外面的声音... <A href="https://github.com/uuu3/u/blob/master/u.md#1" target=_blank><STRONG><FONT size=4>中国禁闻</FONT></STRONG></A><STRONG><FONT size=4> | </FONT></STRONG><A href="https://github.com/uuu3/u/blob/master/u.md#1" target=_blank><STRONG><FONT size=4>全球时事热点</FONT></STRONG></A><STRONG><FONT size=4> | [在线视频高速入口](https://d20sodwahzzwcx.cloudfront.net/98gj)
+
+ **推荐使用 火狐，chrome等非国产浏览器访问(重要)！**
 
 **请记录收藏本网页，里面的网址或软件失效时，我们会及时更新，敬请广传,功德无量！**
 
 ★★天灭中共，瘟疫预警。告訴您的親人和朋友，赶快退出中共的“党、团、队”组织，**三退保平安**，不跟邪党陪葬！★★
 
- </FONT></STRONG><A href="https://d1j7c6m023fl7x.cloudfront.net/dta2V" target=_blank><STRONG><FONT size=4>纪录片《四亿人的觉醒》—对三退精神觉醒运动的调查</FONT></STRONG></A><STRONG><FONT size=4> 
-
+ 
 ★★诚心敬念“**法轮大法好、真善忍好**”，逢凶化吉，遇难呈祥,避瘟疫！★★
 
 ----------------------------------------------------------------------
 
 ![](https://raw.githubusercontent.com/osurf/up/master/Web-Banner.jpg)
 
-**《为什么会有人类》** 法轮功创始人揭示天机！ || [下载PDF文档](https://bitbucket.org/fastfile2010/aaa202102/downloads/20230120.pdf) 
+**《为什么会有人类》** 法轮功创始人揭示天机！ || [下载PDF文档](https://bitbucket.org/cynm2024/down/downloads/20230120.pdf)) 
 
-《共<m>产 主义的 终 极 目的（中国篇）》  [下载TXT版](https://bitbucket.org/fastfile2010/aaa202102/downloads/gczydzjmd.zip)  ||  [PDF阅读&打印版下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/jpn-s.pdf)  
+《共<m>产 主义的 终 极 目的（中国篇）》  [下载【epub手机版】](https://bitbucket.org/cynm2024/down/downloads/JPN-zjmd.epub)  
  
  本着对神造生命的无比珍视，本着对人类的深切关怀，向世人系统分析和揭示“共产邪灵”通过破坏文化、败坏道德而毁灭人类的天大阴谋。
  
@@ -31,18 +32,18 @@
 【电脑版翻墙软件】  看 动 态 网，晓天下事！
 
 
-**自 由 门** 8.0版（2024年5月3日) [点击下载最新版](https://bitbucket.org/fastfile2010/aaa202102/downloads/fg800p.rar) 
+**自 由 门** 8.05版（2025年8月17日) [点击下载最新版](https://github.com/freegate-release/website/archive/fgmalatest.zip)) [8.05版](https://bitbucket.org/fast2027/xiazai/downloads/fg805p.rar) 
 
-**无界 浏览** 21.32 (2021年7月0日)[点击下载最新版](https://bitbucket.org/fastfile2010/aaa202102/downloads/u2132.rar)
+**无界 浏览** 21.32 (2021年7月10日)[点击下载最新版](https://bitbucket.org/fast2027/xiazai/downloads/u2211.zip)
 
-**爱博电视**  ★推荐★海外电视直播IPPOTV绿色版 Ver.12（0944c）[点击下载最新版](https://bitbucket.org/fastfile2010/aaa202102/downloads/iPPOTV.rar)
+**爱博电视**  ★推荐★海外电视直播IPPOTV绿色版 Ver.12（0944c）[点击下载最新版](https://bitbucket.org/fast2027/xiazai/downloads/iPPOTV.rar)
 
 【安卓版翻墙软件】 安卓手机或平板电脑使用
 
-**无界安卓版**  ★推荐★ 下载地址 [无界一点通5.0下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/um5.apk)
-
-**自由门安卓版**  自由门VPN1.3  [下  载](https://bitbucket.org/fastfile2010/aaa202102/downloads/fgvpn.apk)  
+**自由门安卓版** ★推荐★ 自由门VPN1.8 -20261103 [下载](https://gitlab.com/szzd2/www/-/raw/master/szzd/fgvpn.apk)
  
+**无界安卓版**  下载地址 [无界一点通5.0下载](https://bitbucket.org/cynm2024/down/downloads/fast_see.apk)
+
 **翻墙浏览器** 支持win系统及Mac 、linux [最新版](https://github.com/fqcdn/fq/releases)
 
 ------------------------------------------------------------
@@ -59,28 +60,25 @@
 
 [声明退出党团队请点击这里](https://dfxrfb9070id6.cloudfront.net/tui) |||  [网址2](https://dhltq9qxjnmw2.cloudfront.net/tui) 
 
- </FONT></STRONG><A href="https://d1j7c6m023fl7x.cloudfront.net/dta2V" target=_blank><STRONG><FONT size=4>纪录片《四亿人的觉醒》—对三退精神觉醒运动的调查</FONT></STRONG></A><STRONG><FONT size=4> 
+目前退党(团,队)总人数：4.69亿
  
 ---------------------------------------------------------
 **●电子书下载** 
  
- **真相特刊**：PDF[江泽民的三大罪恶](https://bitbucket.org/fastfile2010/aaa202102/downloads/zxtk-jzm.pdf)
-
-**《中华文明史》** 章天亮编著  下载 [pdf版上部](https://bitbucket.org/fastfile2010/aaa202102/downloads/zhwms-a.pdf)  [pdf版下部](https://bitbucket.org/fastfile2010/aaa202102/downloads/zhwms-b.pdf)  [ epub版上部](https://bitbucket.org/fastfile2010/aaa202102/downloads/zhwms-a.epub)  [ epub版下部](https://bitbucket.org/fastfile2010/aaa202102/downloads/zhwms-b.epub)
   
-**最新PDF电子期刊《真相》**：[第96期](https://bitbucket.org/fastfile2010/aaa202102/downloads/zx96.pdf)  [第97期](https://bitbucket.org/fastfile2010/aaa202102/downloads/zx97.pdf) [特刊：疫情凶猛 自救秘诀](https://bitbucket.org/fastfile2010/aaa202102/downloads/zjmj-read.pdf) ||[疫情特刊：瘟疫有眼](https://bitbucket.org/fastfile2010/aaa202102/downloads/wyyy.pdf) 
+**最新PDF电子期刊《真相》**：[第96期](https://bitbucket.org/fast2027/xiazai/downloads/zx96.pdf)  [第97期](https://bitbucket.org/fast2027/xiazai/downloads/zx97.pdf) [特刊：疫情凶猛 自救秘诀](https://bitbucket.org/fast2027/xiazai/downloads/zjmj-read.pdf) |
 
-**九评共产党** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_9p.zip) <STRONG><FONT size=4><A href="https://git.io/fjCRf" target=_blank><STRONG><FONT size=4>在线阅读 </FONT></STRONG></A></FONT></STRONG> 
+**九评共产党** 【epub手机版】[点击下载](https://bitbucket.org/cynm2024/down/downloads/9P.epub) 
 
-**解体党文化** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jtdwh.zip)
+**解体党文化** [点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_jtdwh.zip)
 
-**真实的马克思** [点击下载pdf版](https://bitbucket.org/fastfile2010/aaa202102/downloads/zsmx.pdf)
+**真实的马克思** [点击下载pdf版](https://bitbucket.org/fast2027/xiazai/downloads/zsmx.pdf)
 
-**江泽民其人** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jqr.zip)
+**江泽民其人** [点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_jqr.zip)
 
-**风雨天地行** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_fytdx.zip)
+**风雨天地行** [点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_fytdx.zip)
 
-**绝处逢生** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jcfs.zip)
+**绝处逢生** [点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_jcfs.zip)
 
 **●经典视频下载**（高速）
 
@@ -88,19 +86,19 @@
 
 1999年以后，在中国发生的活摘暴行，一个号称为人民服务的政党在活摘自己国民的器官，这是这个星球没有过的罪恶。今天此罪恶还在延续.。。。
 
-【伪火-天安门自焚真相】[点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/wh.3gp)
+【伪火-天安门自焚真相】[点击下载](https://bitbucket.org/fast2027/xiazai/downloads/wh.3gp)
 
-【古今奇观-藏字石】 [高速下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/stone.3gp) 
+【古今奇观-藏字石】 [高速下载](https://bitbucket.org/fast2027/xiazai/downloads/stone.3gp) 
 
-【64天安门事件】 [高速下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/6-4.3gp) 
+【64天安门事件】 [高速下载](https://bitbucket.org/fast2027/xiazai/downloads/6-4.3gp) 
 
-【朝鲜战争始末】[下载视频](https://bitbucket.org/fastfile2010/aaa202102/downloads/koreawar.3gp)  
+【朝鲜战争始末】[下载视频](https://bitbucket.org/fast2027/xiazai/downloads/koreawar.3gp)  
 
-【江泽民卖国】[高速下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/maiguo.3gp)
+【江泽民卖国】[高速下载](https://bitbucket.org/fast2027/xiazai/downloads/maiguo.3gp)
 
-【地主刘文彩真相 】[下载视频](https://bitbucket.org/fastfile2010/aaa202102/downloads/liuwencai.3gp) 
+【地主刘文彩真相 】[下载视频](https://bitbucket.org/fast2027/xiazai/downloads/liuwencai.3gp) 
 
-【大跃进真相 】[下载视频](https://bitbucket.org/fastfile2010/aaa202102/downloads/DaYueJin.3gp)
+【大跃进真相 】[下载视频](https://bitbucket.org/fast2027/xiazai/downloads/DaYueJin.3gp)
 
 【12集大型记录片：我们告诉未来 】 [在线播放](https://d3nx3jyvdb76se.cloudfront.net/DwRpH)
 
@@ -112,7 +110,7 @@
 
 愿被病痛逼到绝路上的朋友，能够受益，给自己的人生重新敞开希望的大门。
 
-[TXT电子书点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jcfs.zip)
+[TXT电子书点击下载](https://bitbucket.org/fast2027/xiazai/downloads/ebook_jcfs.zip)
 
 -------------------------------------------------------------
 
