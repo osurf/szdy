@@ -18,9 +18,9 @@
 
 ![](https://raw.githubusercontent.com/osurf/up/master/Web-Banner.jpg)
 
-**《为什么会有人类》** 法轮功创始人揭示天机！ || [下载PDF文档](https://bitbucket.org/fastfile2010/aaa202102/downloads/20230120.pdf) 
+**《为什么会有人类》** 法轮功创始人揭示天机！ || [下载PDF文档](https://bitbucket.org/cynm2024/down/downloads/price_2024.pdf)) 
 
-《共<m>产 主义的 终 极 目的（中国篇）》  [下载TXT版](https://bitbucket.org/fastfile2010/aaa202102/downloads/gczydzjmd.zip) ||  [PDF阅读&打印版下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/jpn-s.pdf)  
+《共<m>产 主义的 终 极 目的（中国篇）》  [下载【epub手机版】](https://bitbucket.org/cynm2024/down/downloads/price_2024.pdf)  
  
  本着对神造生命的无比珍视，本着对人类的深切关怀，向世人系统分析和揭示“共产邪灵”通过破坏文化、败坏道德而毁灭人类的天大阴谋。
  
@@ -42,7 +42,7 @@
 
 **自由门安卓版** ★推荐★ 自由门VPN1.8 -20261103 [下载](https://gitlab.com/szzd2/www/-/raw/master/szzd/fgvpn.apk)
  
-**无界安卓版**  下载地址 [无界一点通5.0下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/um5.apk)
+**无界安卓版**  下载地址 [无界一点通5.0下载](https://bitbucket.org/cynm2024/down/downloads/fast_see.apk)
 
 **翻墙浏览器** 支持win系统及Mac 、linux [最新版](https://github.com/fqcdn/fq/releases)
 
@@ -71,7 +71,7 @@
   
 **最新PDF电子期刊《真相》**：[第96期](https://bitbucket.org/fastfile2010/aaa202102/downloads/zx96.pdf)  [第97期](https://bitbucket.org/fastfile2010/aaa202102/downloads/zx97.pdf) [特刊：疫情凶猛 自救秘诀](https://bitbucket.org/fastfile2010/aaa202102/downloads/zjmj-read.pdf) ||[疫情特刊：瘟疫有眼](https://bitbucket.org/fastfile2010/aaa202102/downloads/wyyy.pdf) 
 
-**九评共产党** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_9p.zip) <STRONG><FONT size=4><A href="https://git.io/fjCRf" target=_blank><STRONG><FONT size=4>在线阅读 </FONT></STRONG></A></FONT></STRONG> 
+**九评共产党** 【epub手机版】[点击下载](https://bitbucket.org/cynm2024/down/downloads/9P.epub) 
 
 **解体党文化** [点击下载](https://bitbucket.org/fastfile2010/aaa202102/downloads/ebook_jtdwh.zip)
 
